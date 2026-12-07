@@ -1,7 +1,11 @@
 {
   "strict": true,
-  "approved": [],
+  "approved": [
+    "MNB-D927-A99D"
+  ],
   "revoked": [],
-  "names": {},
+  "names": {
+    "MNB-D927-A99D": "خودم"
+  },
   "expires": {}
 }
